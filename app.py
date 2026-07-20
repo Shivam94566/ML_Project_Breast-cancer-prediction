@@ -5,7 +5,7 @@ import numpy as np
 app = Flask(__name__)
 
 # Load model
-model = pickle.load(open('model/model.pkl', 'rb'))
+model = pickle.load(open('model/model.pkl', 'rb')) 
 scaler = pickle.load(open('model/scaler.pkl', 'rb'))
 
 @app.route('/')
